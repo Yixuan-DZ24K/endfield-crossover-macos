@@ -1,5 +1,7 @@
 # Building and source provenance
 
+**CrossOver 26.3 only.** For Preview ARM64 build 41428 and D3DMetal, use the [reinstall guide](REINSTALL.md).
+
 ## Standalone libraries
 
 Run `./scripts/build.sh` on macOS with Xcode Command Line Tools. It compiles and ad-hoc signs:

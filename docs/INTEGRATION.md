@@ -1,5 +1,7 @@
 # Manual integration model
 
+**CrossOver 26.3 only.** For Preview ARM64 build 41428 and D3DMetal, use the [reinstall guide](REINSTALL.md).
+
 This describes the verified deployment design. It is not an automated fresh-runtime installer. Start with your own compatible CrossOver installation and a rebuilt, matched Wine/DXMT runtime; preserve working copies before local integration.
 
 ## Private runtime per Bottle

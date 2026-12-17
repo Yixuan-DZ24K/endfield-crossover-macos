@@ -25,7 +25,7 @@ for path in sorted(root.rglob("*")):
     if path.is_symlink():
         errors.append(f"{relative}: symlinks are not allowed in the source publication")
         continue
-    if path.suffix.lower() in forbidden or path.name.lower() in {"user.reg", "system.reg", "userdef.reg", "cxbottle.conf"}:
+    if path.suffix.lower() in forbidden or path.name.lower() in {"user.reg", "system.reg", "userdef.reg", "cxbottle.conf", "cxmenu.conf", "reinstall.json", ".endfield-runtime"}:
         errors.append(f"{relative}: runtime/private artifact type")
     if not path.is_file():
         continue

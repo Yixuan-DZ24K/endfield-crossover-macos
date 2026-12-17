@@ -14,6 +14,12 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Check publication contents
         run: python3 scripts/check-publication.py
+      - name: Test ARM64 repair and bottle installation on synthetic data
+        run: python3 tests/test_arm64.py
+      - name: Compile ProArt display detection
+        run: |
+          mkdir -p build/arm64
+          clang -arch arm64 -fobjc-arc -Wall -Werror -Isrc src/arm64/display.m -framework AppKit -framework CoreGraphics -o build/arm64/display
       - name: Build standalone x86_64 libraries
         run: ./scripts/build.sh
       - name: Run geometry and offscreen AppKit tests

@@ -14,3 +14,11 @@ __pycache__/
 *.dylib
 *.zip
 *.tar*
+
+# Local CrossOver configuration and installer backups
+.endfield-runtime/
+.endfield-inactive-*/
+.endfield-stage-*/
+cxbottle.conf
+cxmenu.conf
+reinstall.json

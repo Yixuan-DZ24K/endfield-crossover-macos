@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-17 · CrossOver Preview ARM64
+
+- Repair the observed world-loading freeze in a private Wine runtime for build 27.0.0.41428.
+- Add [reinstall, verification and restore commands](docs/REINSTALL.md) for the GRYPHLINK edition with D3DMetal and CrossArch.
+- Add an optional ProArt PA279CDV selector and automated tests using synthetic files.
+- Keep the original 26.3 display repair separate.
+
 ## v0.1.0 — 2026-10-15
 
 Initial public source snapshot recovered from the verified local installation.
